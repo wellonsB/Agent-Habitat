@@ -155,3 +155,4 @@ Realiti 1.0 builds *on* the original Relax runtime. Its source, Apartment code, 
 [Browse the complete pre-1.0 archive](https://github.com/meatproxy69/Realitiagentframework/tree/archive/realiti-4.8-before-1.0) · [Original pinned V20 commit](https://github.com/meatproxy69/Realitiagentframework/tree/29409537988f779d78fa04a5d903f599f7154034) · [Historical READMEs and release notes](./archive/README.md) · [Previous 4.0 Apartment beta](https://github.com/meatproxy69/Realitiagentframework/releases/tag/v4.0.0-beta.1)
 
 For the deeper story, read [Why Realiti exists](./docs/RESEARCH_STORY.md). Contributions follow [CONTRIBUTING.md](./CONTRIBUTING.md), responsible reporting follows [SECURITY.md](./SECURITY.md), and the project retains its [AGPL-3.0 code license](./LICENSE), [content license](./LICENSE-CONTENT.md) and [trademark terms](./TRADEMARKS.md).
+# Agent-Habitat
